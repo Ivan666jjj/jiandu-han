@@ -73,7 +73,8 @@
     $('candidates').hidden = true;
     $('empty').hidden = true;
     $('bigGlyph').textContent = g;
-    $('linkYigezi').href = 'https://ivan666jjj.github.io/yigezi/#z=' + encodeURIComponent(g);
+    const yigeziBase = 'https://ivan666jjj.github.io/yigezi/';
+    $('linkYigezi').href = /^[\u4e00-\u9fff]$/.test(g) ? yigeziBase + '#z=' + encodeURIComponent(g) : yigeziBase;
     const m = state.meta[g] || {};
     const bits = [];
     if (m.pinyin) bits.push('拼音 ' + m.pinyin);
