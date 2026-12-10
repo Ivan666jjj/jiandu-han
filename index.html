@@ -16,6 +16,7 @@
     <span class="brand-text"><b>秦汉简牍字形检索</b><small>汉简卷 · <span data-stat="total">93,644</span> 件字形</small></span>
   </a>
   <nav class="mast-nav">
+    <a href="#network">相关站点</a>
     <a href="#about">数据与许可</a>
   </nav>
 </header>
@@ -68,6 +69,12 @@
         <button class="ghost" type="button" id="random">随机一字</button>
       </div>
     </header>
+    <div class="crosslinks" id="crosslinks">
+      <span>继续看</span>
+      <a id="linkYigezi" href="https://ivan666jjj.github.io/yigezi/" target="_blank" rel="noopener">一个字的一生 · 字形演变</a>
+      <a href="https://ivan666jjj.github.io/zhuanshu-tools/" target="_blank" rel="noopener">篆书工具</a>
+      <a href="https://ivan666jjj.github.io/shijing-guyin/" target="_blank" rel="noopener">诗经古音</a>
+    </div>
     <div class="candidates" id="candidates" hidden></div>
     <div class="grid" id="grid"></div>
     <div class="more"><button class="ghost" type="button" id="more" hidden>显示更多</button></div>
@@ -79,6 +86,28 @@
     <p>本页只展示汉简来源的 DeepJiandu 字形数据：<b>93,644 件字形、2,241 个不同字、7,398 支简</b>。每条记录附有出处简号，图片按字重新拼为 366 张 1024×1024 图集，检索时按需加载。</p>
     <p>数据来源：Liu Yiran, Zhang Qiang, et al. <i>DeepJiandu Dataset for Character Detection and Recognition on Jiandu Manuscript</i>. Scientific Data 12, 398 (2025). DOI <a href="https://doi.org/10.57760/sciencedb.08560" target="_blank" rel="noopener">10.57760/sciencedb.08560</a>，许可 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。图版经 64×64 灰度归一化并拼为图集，属对原数据的转换性整理；引用时请保留上述署名与许可信息。</p>
     <p class="muted">本页不含课程内部字形谱、悬泉汉简框选材料或其他未获再分发许可的数据。</p>
+  </section>
+
+  <section class="network" id="network">
+    <h2>汉字 · 数字人文</h2>
+    <p class="network-lede">同一个字，可以在这里看简帛写法，再去旁边看字形演变、篆形与古音。</p>
+    <div class="net-grid">
+      <a href="https://ivan666jjj.github.io/yigezi/" target="_blank" rel="noopener">
+        <b>一个字的一生</b><span>甲骨文 · 小篆 · 繁体 · 简体四维对照</span>
+      </a>
+      <a href="https://ivan666jjj.github.io/zhuanshu-tools/" target="_blank" rel="noopener">
+        <b>篆书工具</b><span>篆书 / 甲骨文卡片与表情包</span>
+      </a>
+      <a href="https://ivan666jjj.github.io/shijing-guyin/" target="_blank" rel="noopener">
+        <b>诗经古音</b><span>上古 / 中古拟音与朗读</span>
+      </a>
+      <a href="https://github.com/Ivan666jjj/xiaozhuan-ime" target="_blank" rel="noopener">
+        <b>小篆输入法</b><span>macOS 小篆输入 · 开源</span>
+      </a>
+      <a href="https://github.com/Ivan666jjj/zijian" target="_blank" rel="noopener">
+        <b>字鉴</b><span>历代字形速查 · 开源</span>
+      </a>
+    </div>
   </section>
 </main>
 
