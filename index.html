@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF7F0">
+<title>秦汉简牍字形检索 · 汉简卷</title>
+<meta name="description" content="查一个字，看它在汉简里怎么写。DeepJiandu 汉简字形 93,644 件，逐条标注出处简号。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="mast">
+  <a class="brand" href="./" aria-label="返回首页">
+    <span class="brand-seal">简</span>
+    <span class="brand-text"><b>秦汉简牍字形检索</b><small>汉简卷 · <span data-stat="total">93,644</span> 件字形</small></span>
+  </a>
+  <nav class="mast-nav">
+    <a href="#about">数据与许可</a>
+  </nav>
+</header>
+
+<main class="shell">
+  <section class="hero" id="home">
+    <p class="kicker">汉简 · 字形档案</p>
+    <h1>查一个字，看它在汉简里怎么写。</h1>
+    <p class="lede">输入简体或繁体字，查看 DeepJiandu 汉简字形库中的全部写法与出处简号。每一件都标注原简编号。</p>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr-only" for="q">输入汉字</label>
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4.3-4.3"></path></svg>
+      <input id="q" name="q" type="search" maxlength="64" autocomplete="off" spellcheck="false" placeholder="输入汉字，如：月 / 简 / 牍" aria-label="输入汉字">
+      <button type="submit">检索</button>
+    </form>
+    <div class="examples" aria-label="检索示例">
+      <span>示例</span>
+      <button type="button" data-q="月">月</button>
+      <button type="button" data-q="简">简</button>
+      <button type="button" data-q="牍">牍</button>
+      <button type="button" data-q="卒">卒</button>
+      <button type="button" data-q="候">候</button>
+      <button type="button" id="randomTop">随机看一字</button>
+    </div>
+    <p class="hint" id="hint">支持扩展区字与部件字；输入拼音（如 yue）可查候选。</p>
+  </section>
+
+  <section class="stats" id="stats" aria-label="数据规模">
+    <div><b data-stat="total">93,644</b><span>字形</span></div>
+    <div><b data-stat="glyphs">2,241</b><span>不同字</span></div>
+    <div><b data-stat="slips">7,398</b><span>支简</span></div>
+    <div><b data-stat="sheets">366</b><span>图集</span></div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite">
+    <header class="result-head">
+      <div class="glyph-title">
+        <span class="big-glyph" id="bigGlyph"></span>
+        <div>
+          <p class="meta-line" id="metaLine"></p>
+          <p class="count-line" id="countLine"></p>
+        </div>
+      </div>
+      <div class="result-actions">
+        <form class="mini-search" id="searchForm2" role="search">
+          <label class="sr-only" for="q2">再查一个字</label>
+          <input id="q2" type="search" maxlength="64" autocomplete="off" spellcheck="false" placeholder="再查一个字">
+          <button type="submit">检索</button>
+        </form>
+        <button class="ghost" type="button" id="random">随机一字</button>
+      </div>
+    </header>
+    <div class="candidates" id="candidates" hidden></div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="ghost" type="button" id="more" hidden>显示更多</button></div>
+    <p class="empty" id="empty" hidden></p>
+  </section>
+
+  <section class="about" id="about">
+    <h2>数据与许可</h2>
+    <p>本页只展示汉简来源的 DeepJiandu 字形数据：<b>93,644 件字形、2,241 个不同字、7,398 支简</b>。每条记录附有出处简号，图片按字重新拼为 366 张 1024×1024 图集，检索时按需加载。</p>
+    <p>数据来源：Liu Yiran, Zhang Qiang, et al. <i>DeepJiandu Dataset for Character Detection and Recognition on Jiandu Manuscript</i>. Scientific Data 12, 398 (2025). DOI <a href="https://doi.org/10.57760/sciencedb.08560" target="_blank" rel="noopener">10.57760/sciencedb.08560</a>，许可 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。图版经 64×64 灰度归一化并拼为图集，属对原数据的转换性整理；引用时请保留上述署名与许可信息。</p>
+    <p class="muted">本页不含课程内部字形谱、悬泉汉简框选材料或其他未获再分发许可的数据。</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>秦汉简牍字形检索 · 汉简卷</span>
+  <span>DeepJiandu · CC BY 4.0</span>
+</footer>
+
+<div class="viewer" id="viewer" hidden>
+  <div class="viewer-panel" role="dialog" aria-modal="true" aria-label="字形放大">
+    <button class="viewer-close" id="viewerClose" type="button" aria-label="关闭">×</button>
+    <div class="viewer-sprite" id="viewerSprite"></div>
+    <p class="viewer-cap" id="viewerCap"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
