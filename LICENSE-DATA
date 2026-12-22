@@ -1,0 +1,7 @@
+# 数据许可说明（jiandu-han）
+
+- **页面代码**（`index.html` / `app.css` / `app.js` 等）：MIT，见 `LICENSE`。
+- **汉简字形数据**：来自 DeepJiandu 数据集，按 **CC BY 4.0** 提供，详见 `NOTICE.txt`。
+  - 引用：Liu Yiran, Zhang Qiang, Qi Ying, et al. DeepJiandu Dataset for Character Detection and Recognition on Jiandu Manuscript. *Scientific Data* 12, 398 (2025). DOI: 10.57760/sciencedb.08560 / 10.1038/s41597-025-04716-3
+  - 图版经 64×64 灰度归一化，并按字重新拼为 366 张 1024×1024 图集；属对原数据的转换性整理，不暗示原作者背书。
+- 本页只含汉简来源，不含课程内部字形谱、悬泉汉简框选材料或其他未获再分发许可的数据。
