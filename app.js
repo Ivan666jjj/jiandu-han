@@ -73,7 +73,7 @@
     $('candidates').hidden = true;
     $('empty').hidden = true;
     $('bigGlyph').textContent = g;
-    const yigeziBase = 'https://ivan666jjj.github.io/yigezi/';
+    const yigeziBase = 'https://yigezi-life.pages.dev/';
     $('linkYigezi').href = /^[\u4e00-\u9fff]$/.test(g) ? yigeziBase + '#z=' + encodeURIComponent(g) : yigeziBase;
     const m = state.meta[g] || {};
     const bits = [];
